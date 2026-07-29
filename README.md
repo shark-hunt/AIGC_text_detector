@@ -168,4 +168,4 @@ Our code refers to the following GitHub repo:
 
 https://github.com/openai/gpt-2-output-dataset
 
-We sincerely thank their authors for open-sourcing.
+We sincerely thank their authors for open-sourcing.
